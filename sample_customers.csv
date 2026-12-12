@@ -1,0 +1,9 @@
+Customer_ID,Age,Monthly_Spend,Visits_Per_Month,Membership,Churned
+101,22,1200,2,Basic,1
+102,35,3500,8,Premium,0
+103,29,2200,4,Basic,0
+104,42,4800,10,Premium,0
+105,31,3100,6,Standard,0
+106,26,1800,3,Basic,1
+107,51,5200,11,Premium,0
+108,38,3900,7,Standard,0
